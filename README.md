@@ -1,5 +1,7 @@
 # Luce
 
+**English** · [한국어](README.ko.md)
+
 **Describe the decision. Supply your inputs or generate them with an LLM. Luce trains a LoRA + decision head on an open model and serves decision probabilities.**
 
 > "Almeida says Jev is trained exclusively on synthetic data" — [TechCrunch, 2026-09-18](https://techcrunch.com/2026/09/18/a-new-kind-of-ai-model-from-a-chatgpt-inventor-is-thrilling-developers/)
